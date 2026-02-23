@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&family=Noto+Serif+SC:wght@300;400;700&family=Manrope:wght@200;300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Serif SC", serif;
+  --color-primary: #34d3f2;
+  --color-ocean-dark: #0a0c10;
+  --color-ocean-surface: #121d28;
+}
+
+@layer base {
+  body {
+    @apply bg-ocean-dark text-slate-300 antialiased;
+    scroll-behavior: smooth;
+  }
+}
+
+.glowing-text {
+  text-shadow: 0 0 20px rgba(52, 211, 242, 0.6), 0 0 40px rgba(52, 211, 242, 0.2);
+}
+
+.glass-nav {
+  backdrop-filter: blur(12px);
+  background-color: rgba(10, 12, 16, 0.8);
+}
+
+.editorial-title {
+  letter-spacing: 0.1em;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.05);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #34d3f2;
+  border-radius: 10px;
+}
